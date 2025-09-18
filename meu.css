@@ -1,0 +1,20 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    background-color: darkgray;
+    margin: 0;
+    padding: 0S;
+}
+header {
+    background-color: black;
+    color: white;
+    padding: 10px;
+}
+footer {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    bottom: 0;
+}
